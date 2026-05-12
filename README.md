@@ -60,8 +60,47 @@ Fitness-Zone/
 │   └── gym-bg.jpg
 │
 └── README.md
+```
+
 ---
+
+# 📸 Project Screenshot
 
 <img width="1919" height="897" alt="Screenshot 2026-05-12 214726" src="https://github.com/user-attachments/assets/c104f844-7a38-4a32-987d-e1569d8a907b" />
 
+---
 
+# 🧠 Concepts Practiced
+
+- HTML page structure
+- Navigation bars
+- Forms and input fields
+- CSS borders and styling
+- Background images
+- Margin and padding
+- Button styling
+- Basic positioning and alignment
+
+---
+
+# ▶️ How to Run the Project
+
+```bash
+git clone https://github.com/your-username/Fitness-Zone.git
+```
+
+Open `index.html` in your browser.
+
+---
+
+# 👨‍💻 Author
+
+**Akash**
+
+Beginner Frontend Project using HTML & CSS
+
+---
+
+# 📄 License
+
+This project is created for learning and educational purposes.
