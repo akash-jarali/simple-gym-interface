@@ -60,6 +60,7 @@ Fitness-Zone/
 │   └── gym-bg.jpg
 │
 └── README.md
+---
 
 <img width="1919" height="897" alt="Screenshot 2026-05-12 214726" src="https://github.com/user-attachments/assets/c104f844-7a38-4a32-987d-e1569d8a907b" />
 
